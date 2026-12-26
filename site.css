@@ -78,6 +78,11 @@ footer .brand{font-size:17px;gap:8px;letter-spacing:-.5px;color:var(--ink)}
 .widget-hero h1{font-size:clamp(38px,5vw,72px)}
 .article{display:grid;grid-template-columns:1fr 1fr;gap:7%;padding-block:74px}
 .article h2{margin-bottom:22px;font-size:32px}
+.support{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:32px 36px;margin-bottom:60px;border-radius:24px;background:linear-gradient(110deg,#eff7ff,#eeedff)}
+.support h2{font-size:28px;letter-spacing:-.04em;margin-bottom:8px}
+.coffee{display:inline-flex;flex-shrink:0;align-items:center;gap:10px;padding:15px 22px;border-radius:32px;background:#ffdd00;color:#16182a;font-weight:660;font-size:15px;transition:.2s}
+.coffee .arrow:first-child{width:21px;height:21px}
+.coffee:hover{background:#ffcf00;transform:translateY(-2px)}
 @media(max-width:1050px){
   .wrap{width:90%}
   .catalog{gap:16px}
@@ -88,6 +93,7 @@ footer .brand{font-size:17px;gap:8px;letter-spacing:-.5px;color:var(--ink)}
   .copy p{min-height:6.12em}
 }
 @media(max-width:820px){
+  .support{flex-direction:column;align-items:start;gap:18px;padding:26px;margin-bottom:38px}
   .catalog{grid-template-columns:1fr;gap:22px}
   .copy p{min-height:0}
   .phone{top:10cqw}
