@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Buds Control for Android · Bitamorph</title>
-  <meta name="description" content="Preview the Buds Control widget for Moto Buds, learn how to add it to Android, and request support for your model.">
+  <title>Buds Control for Android and Windows · Bitamorph</title>
+  <meta name="description" content="Download Buds Control for Windows 11 or set up the Android widget to see Moto Buds battery levels and change noise control.">
   <link rel="icon" href="assets/mark.svg">
   <link rel="stylesheet" href="site.css">
 </head>
@@ -19,16 +19,23 @@
     </nav>
   </header>
   <main id="main">
-    <section class="hero widget-hero" aria-labelledby="buds">
+    <section id="windows" class="hero widget-hero" aria-labelledby="buds">
       <div class="wrap stage">
         <div class="intro">
           <img class="app-icon buds-icon" src="assets/buds-icon.png" alt="" width="70" height="70">
           <h1 id="buds">Buds Control</h1>
-          <p>See the battery level of each earbud and the case. Switch between noise cancellation and transparency with a tap on your Android home screen.</p>
-          <a class="primary" href="#setup">How to add the widget ↓</a>
+          <p>Check the charge of each earbud and the case. Switch noise modes from your Windows system tray or Android home screen.</p>
+          <div class="download-actions">
+            <a class="primary" href="https://github.com/Bitamorph-Technologies/Buds-Control-Releases/releases/latest/download/BudsControl.exe" aria-describedby="windows-info">
+              <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+              Download for Windows
+            </a>
+            <div id="windows-info">Windows 11 x64 · Unsigned preview · <a href="https://github.com/Bitamorph-Technologies/Buds-Control-Releases/releases/latest">Release notes</a></div>
+            <a class="more" href="#setup">Android setup ↓</a>
+          </div>
         </div>
         <fieldset class="widget-demo">
-          <legend>Preview the widget theme</legend>
+          <legend>Preview the Android widget theme</legend>
           <img class="dark" src="assets/combined_dark.png" alt="Dark Moto Buds widget with battery levels, refresh and four noise modes" width="787" height="393">
           <img class="light" src="assets/combined_light.png" alt="Light Moto Buds widget with battery levels, refresh and four noise modes" width="787" height="393">
           <div>
@@ -40,14 +47,19 @@
     </section>
     <div class="wrap article">
       <section id="setup">
-        <h2>Set up your widget</h2>
+        <h2>Set up the Android widget</h2>
         <p>With Buds Control installed, pair your earbuds in Android’s Bluetooth settings. Open the app, allow Nearby devices, and select your earbuds if prompted.</p>
         <p>Tap <strong>Widgets</strong> and choose <strong>Buds Control</strong> for battery levels and noise controls together. You can also add separate widgets from the Android home screen.</p>
         <p>If the battery levels look out of date, tap the circular arrow on the widget to refresh the connection.</p>
       </section>
       <section>
+        <h2>Use the Windows tray app</h2>
+        <p>Connect your Moto Buds 2 Fusion in Windows Bluetooth settings. Run <strong>BudsControl.exe</strong> and click the earbuds icon by the clock. Look under the up arrow if the icon is hidden.</p>
+        <p>The app stays connected when you close the panel. To update, right-click the tray icon, choose <strong>Exit Buds Control</strong> and replace the EXE.</p>
+      </section>
+      <section class="compatibility">
         <h2>Will my earbuds work?</h2>
-        <p>Buds Control has been tested with Moto Buds 2 Fusion on Android. Other models may offer different controls.</p>
+        <p>Buds Control supports Moto Buds 2 Fusion on Android and Windows. Other models may offer different controls.</p>
         <p>If your earbuds are missing, send the brand, exact model, and which features you’d like to use. Please leave out serial numbers and Bluetooth addresses.</p>
         <a class="more" href="mailto:bitamorphtech@gmail.com?subject=Buds%20Control%20device%20request&amp;body=Brand%20and%20model%3A%20%0ARequested%20features%3A%20">Request device support ↗</a>
       </section>
